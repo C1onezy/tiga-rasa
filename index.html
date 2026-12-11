@@ -270,18 +270,6 @@ body.locked{overflow:hidden}
 .step p{color:var(--muted);font-size:.93rem;max-width:30ch;margin:0 auto}
 .step p b{color:var(--gold-2);font-weight:700}
 
-/* ---------- testimonials ---------- */
-.testi-grid{display:grid;gap:22px}
-.testi{background:linear-gradient(175deg,var(--card),var(--bg-2));border:1px solid var(--line);border-radius:var(--r);padding:30px 26px;position:relative;transition:transform .4s ease,border-color .4s ease}
-.testi:hover{transform:translateY(-6px);border-color:rgba(212,175,55,.4)}
-.testi .quote-mark{font-family:var(--font-display);font-size:4.2rem;line-height:.6;color:var(--gold);opacity:.5;display:block;margin-bottom:14px}
-.testi .stars{color:var(--gold);letter-spacing:3px;font-size:.85rem;margin-bottom:12px}
-.testi p{font-size:.95rem;color:var(--cream);opacity:.92}
-.testi .who{display:flex;align-items:center;gap:13px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line-soft)}
-.avatar{flex:none;width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.92rem;background:linear-gradient(135deg,#3a2a12,#1f150a);border:1px solid rgba(212,175,55,.4);color:var(--gold-2)}
-.testi .who b{display:block;font-size:.95rem}
-.testi .who small{color:var(--muted);font-size:.8rem}
-
 /* ---------- FAQ ---------- */
 .faq-wrap{max-width:780px;margin:0 auto;display:grid;gap:12px}
 .faq{border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden;transition:border-color .3s}
@@ -376,7 +364,6 @@ footer .brand-logo{height:58px}
 /* ---------- responsive ---------- */
 @media (min-width:640px){
   .usp-grid{grid-template-columns:repeat(3,1fr)}
-  .testi-grid{grid-template-columns:repeat(3,1fr)}
   .steps{grid-template-columns:repeat(3,1fr)}
   .hero-stats{gap:30px 54px}
 }
@@ -429,7 +416,6 @@ footer .brand-logo{height:58px}
         <li><a href="#produk">Produk</a></li>
         <li><a href="#komposisi">Komposisi</a></li>
         <li><a href="#cara-pesan">Cara Pesan</a></li>
-        <li><a href="#testimoni">Testimoni</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
     </nav>
@@ -453,7 +439,6 @@ footer .brand-logo{height:58px}
   <a href="#produk">Produk</a>
   <a href="#komposisi">Komposisi</a>
   <a href="#cara-pesan">Cara Pesan</a>
-  <a href="#testimoni">Testimoni</a>
   <a href="#faq">FAQ</a>
 </div>
 
@@ -689,40 +674,6 @@ footer .brand-logo{height:58px}
   </div>
 </section>
 
-<!-- ================= TESTIMONI ================= -->
-<section class="section" id="testimoni" style="background:var(--bg-2)">
-  <div class="container">
-    <div class="sec-head reveal">
-      <span class="sec-eyebrow">kata mereka</span>
-      <h2>Buktinya di <span class="gold-text">Ulasan.</span></h2>
-      <p>Ini kata anak-anak yang udah nyobain Dubai Chewy Cookie. Kamu berikutnya?</p>
-      <div class="ornament"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2L12 3z"/></svg></div>
-    </div>
-    <div class="testi-grid">
-      <div class="testi reveal">
-        <span class="quote-mark">“</span>
-        <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
-        <p>Untuk rasanya enakk. Affordable jugaa. Dan juga balance.
-        
-        </p>
-        <div class="who"><div class="avatar">KR</div><div><b>Kirana</b><small>Siswa Kelas 11</small></div></div>
-      </div>
-      <div class="testi reveal" style="--d:.14s">
-        <span class="quote-mark">“</span>
-        <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
-        <p>Harga 15rb worth it banget — isian pistachio-nya berasa, bukan cuma nama rasa. Dubai Chewy Cookie-nya beneran lumer, sesuai namanya.</p>
-        <div class="who"><div class="avatar">NP</div><div><b>Nadia P.</b><small>Siswa Kelas XI</small></div></div>
-      </div>
-      <div class="testi reveal" style="--d:.28s">
-        <span class="quote-mark">“</span>
-        <div class="stars" aria-label="5 dari 5 bintang">★★★★★</div>
-        <p>Salut coklat bubuknya emang bisa berantakan di tangan, tapi worth it banget. Glaze pistachio-nya rapi di atasnya — estetik buat difoto dulu sebelum dimakan.</p>
-        <div class="who"><div class="avatar">RD</div><div><b>Rafi D.</b><small>Siswa Kelas 8</small></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- ================= FAQ ================= -->
 <section class="section" id="faq">
   <div class="container">
@@ -817,7 +768,6 @@ footer .brand-logo{height:58px}
           <li><a href="#komposisi">Komposisi</a></li>
           <li><a href="#undian">Undian Mingguan</a></li>
           <li><a href="#cara-pesan">Cara Pesan</a></li>
-          <li><a href="#testimoni">Testimoni</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
       </div>
@@ -906,7 +856,7 @@ footer .brand-logo{height:58px}
      Contoh:  var WINNERS = ['Nama Pemenang Minggu Ini'];
      Belum ada pemenang / mau dikosongkan:  var WINNERS = [];
      ================================================================= */
-  var WINNERS = ['Fardeen Ishak'];
+  var WINNERS = ['Aisyah Putri'];
 
   document.documentElement.classList.remove('no-js');
 
