@@ -349,7 +349,7 @@ footer .brand-logo{height:58px}
 .cart-foot .btn-ghost{margin-top:10px;padding:13px 20px;font-size:.9rem}
 
 /* ---------- toast ---------- */
-.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:980;display:flex;align-items:center;gap:12px;background:rgba(27,18,11,.95);border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:12px 20px;font-size:.9rem;font-weight:500;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .4s cubic-bezier(.34,1.4,.64,1);max-width:calc(100vw - 32px)}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);z-index:980;display:flex;align-items:center;gap:12px;background:rgba(27,18,11,.95);border:1px solid rgba(212,175,55,.4);border-radius:999px;padding:12px 20px;font-size:.9rem;font-weight:500;box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:all .4s cubic-bezier(.34,1.4,.64,1);width:max-content;max-width:calc(100vw - 32px)}
 .toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .toast svg{width:17px;height:17px;color:var(--pist);flex:none}
 .toast button{color:var(--gold-2);font-weight:700;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
@@ -382,7 +382,8 @@ footer .brand-logo{height:58px}
   .fc-1{left:-6px;top:11%}
   .fc-2{right:-6px}
   .wa-float{right:16px;bottom:16px;width:52px;height:52px}
-  .toast{bottom:80px}
+  .toast{bottom:80px;padding:9px 15px;font-size:.8rem;gap:9px;max-width:calc(100vw - 44px)}
+  .toast svg{width:15px;height:15px}
   .step:not(:last-child)::after{display:none}
   .steps{gap:38px}
   .hero-stats{gap:20px 30px}
